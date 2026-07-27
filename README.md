@@ -1,6 +1,7 @@
 # 📓 Daily Journal
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
+[**Repository**](https://github.com/Henry-Samuel/dailyjournal)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
 ![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?logo=prisma)
 ![SQLite](https://img.shields.io/badge/SQLite-Local-003B57)
