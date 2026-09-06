@@ -9,7 +9,23 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   title: "Daily Journal",
-  description: "Capture thoughts and moods in one place",
+  description: "Clean, focused local-first journaling app built with Next.js, TypeScript, Tailwind, Prisma, and SQLite.",
+  metadataBase: new URL("https://github.com/Henry-Samuel/dailyjournal"),
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Daily Journal",
+    description: "Local-first journaling with Next.js, Prisma, and SQLite.",
+    url: "https://github.com/Henry-Samuel/dailyjournal",
+    siteName: "Daily Journal",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Daily Journal",
+    description: "Local-first journaling with Next.js, Prisma, and SQLite.",
+  },
 };
 
 export default function RootLayout({

@@ -2,6 +2,8 @@
   "name": "dailyjournal",
   "version": "0.1.0",
   "private": true,
+  "repository": "https://github.com/Henry-Samuel/dailyjournal",
+  "homepage": "https://github.com/Henry-Samuel/dailyjournal",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
